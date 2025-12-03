@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTRO - Moda Urbana</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">ULTRO</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h2 class="hero-title">ESTILO URBANO REDEFINIDO</h2>
+            <p class="hero-text">Descubre la nueva colección de ULTRO. Ropa diseñada para quienes viven la ciudad con intensidad y autenticidad.</p>
+        </div>
+    </section>
+
+    <!-- Catálogo Section -->
+    <section id="catalogo" class="catalogo">
+        <div class="container">
+            <h2 class="section-title">CATÁLOGO</h2>
+            <div class="productos-grid">
+                <!-- Producto 1 -->
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400&h=500&fit=crop" alt="Chaqueta Urbana">
+                    <h3>Chaqueta Urbana</h3>
+                    <p class="precio">$89.99</p>
+                    <button class="btn-agregar" data-nombre="Chaqueta Urbana" data-precio="89.99">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop" alt="Sudadera Negra">
+                    <h3>Sudadera Negra</h3>
+                    <p class="precio">$54.99</p>
+                    <button class="btn-agregar" data-nombre="Sudadera Negra" data-precio="54.99">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop" alt="Pantalón Cargo">
+                    <h3>Pantalón Cargo</h3>
+                    <p class="precio">$69.99</p>
+                    <button class="btn-agregar" data-nombre="Pantalón Cargo" data-precio="69.99">Agregar al carrito</button>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop" alt="Camiseta Básica">
+                    <h3>Camiseta Básica</h3>
+                    <p class="precio">$29.99</p>
+                    <button class="btn-agregar" data-nombre="Camiseta Básica" data-precio="29.99">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito Section -->
+    <section id="carrito" class="carrito">
+        <div class="container">
+            <h2 class="section-title">CARRITO DE COMPRAS</h2>
+            <div class="carrito-contenido">
+                <div id="lista-carrito">
+                    <p class="carrito-vacio">Tu carrito está vacío</p>
+                </div>
+                <div class="carrito-footer">
+                    <p class="total">Total: <span id="total-precio">$0.00</span></p>
+                    <button id="btn-vaciar" class="btn-vaciar">Vaciar carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">CONTACTO</h2>
+            <form class="contacto-form">
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn-enviar">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ULTRO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+</html>
